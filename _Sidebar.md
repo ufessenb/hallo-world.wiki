@@ -1,3 +1,3 @@
-`Seite1`
-`Seite2`
-`Seite3`
+1. `Seite1`
+1. `Seite2`
+1. `Seite3`
